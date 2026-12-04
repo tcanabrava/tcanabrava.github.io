@@ -11,4 +11,4 @@ quick_navigation_buttons = true
 enable_cards_tag_filtering = false
 +++
 
-Things I work on. Each card links out to where the code actually lives.
+Things I work on.
