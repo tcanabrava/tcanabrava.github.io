@@ -2,7 +2,6 @@
 title = "Running a CUDA Mandelbrot on Slurm with easypp"
 date = 2026-12-04
 description = "A small C++ project that uses MPI, OpenMP and CUDA, and what easypp can infer from its source tree on a cluster."
-draft = true
 
 [taxonomies]
 tags = ["cpp", "hpc", "cuda", "slurm"]
